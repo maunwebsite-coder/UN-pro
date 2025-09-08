@@ -1,0 +1,189 @@
+.navbarx {
+    overflow: hidden;
+    position: fixed; /* Set the navbar to fixed position */
+    top: 0; /* Position the navbar at the top of the page */
+    width: 100%; /* Full width */
+    z-index:1 ;
+    box-shadow:0 2px 5px 0 rgba(0,0,0,0.16),0 2px 10px 0 rgba(0,0,0,0.12);
+  
+  }
+
+  
+
+  @media only screen and (min-width: 900px) {
+
+      .centered_text {
+          position: absolute;
+          top: 30%;
+          left: 50%;
+          transform: translate(-50%, -50%);
+          color: white; 
+        }
+      .searchx{
+          position: absolute;
+          top: 40%;
+          left: 50%;
+          transform: translate(-50%, -50%);
+          width: 35%;
+          height:50px;
+          margin-top: auto;
+
+          }
+          .mainLeft_text{
+            position: absolute;
+            top: 30%;
+            left: 20%;
+            transform: translate(-50%, -50%);
+            color: brown;
+            font-size: 100px;
+          }
+
+          .finded_text{
+              position: absolute;
+              top: 38%;
+              left: 20%;
+              transform: translate(-50%, -50%);
+              color: brown;  
+          }
+
+          h1{
+            font-size: 45px;
+          }
+  }  
+
+  @media only screen and (max-width: 900px) {
+    .searchx{
+      width: 85%;
+      height:50px;
+      }
+
+      h1{
+        font-size: 35px;
+      }
+
+      .mainLeft_text{
+        position: absolute;
+        top: 17%;
+        left: 18%;
+        transform: translate(-50%, -50%);
+        color: brown;
+        font-size: 50px;
+      }
+
+      .finded_text{
+        position: absolute;
+        top: 22%;
+        left: 18%;
+        transform: translate(-50%, -50%);
+        color: brown;  
+    }
+  }
+
+
+
+  .imgSlide{
+    
+    width: 80% !important;
+   
+  }
+
+  .butSlide{
+    width: 30% !important;
+  }
+  
+  .mainButton{
+    background-color: brown !important;
+    color: white !important;
+  }
+
+ .footIcon{
+   font-size: 30px;
+   
+ }
+
+ .footIcon :hover{
+   color: brown;
+ }
+ footer h5{
+   text-align: left;
+   font-weight: bold;
+ }
+ footer p{
+   text-align: left;
+ }
+
+ footer ul{
+   text-align: left;
+   padding: 0;
+ }
+
+ footer li{
+   list-style: none;
+ }
+
+ footer a{
+   text-decoration: none;
+   color: #ffffff;
+   
+ }
+
+ footer .liaColor li :hover{
+   color: brown ;
+ }
+
+ .liEmail :hover{
+   color: brown;
+ }
+
+ /* .aSearch{
+  text-decoration: none ;
+  color: #ffffff !important;
+ } */
+
+
+
+
+
+ /* .buttSar{
+  background-color: brown;
+  border-style: none;
+  color: #ffffff;
+ 
+ }
+
+ .buttSarM{
+  background-color:#ecf0ff !important;
+  color: brown;
+  border-style: none;
+  
+ } */
+
+
+.custom-control{
+  font-weight: normal;
+  
+}
+.dropdown-toggle{
+  padding-left: 10px;
+  border-radius: 0px !important;
+  
+}
+.dropdown.dropdown-lg .dropdown-menu {
+  padding: 15px;
+  
+}
+.input-group .form-control{
+  width: 74%;
+  border-radius: 0.25rem !important;
+  
+}
+.dropdown.dropdown-lg .dropdown-menu{
+  min-width: 320px;
+  
+}
+.dropdown-menu{
+  box-shadow:0 2px 5px 0 rgba(0,0,0,0.16),0 2px 10px 0 rgba(0,0,0,0.12);
+  
+}
+
+
